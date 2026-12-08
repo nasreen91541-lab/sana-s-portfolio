@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sana's Portfolio</title>
+    <style>
+      *{
+            background-color:#090814;
+            color:white;
+            padding-left:20px;
+      }
+      header{
+        background-color:#100d1c;
+        border-bottom:1px solid #49305f;
+        position: sticky;
+        top:0;
+        padding-left:0px;
+        display:flex;
+        flex-direction:row;
+      }
+      header nav{
+        display:flex;
+        justify-content:space-between;
+        align-items:center;
+        padding:20px;
+      }
+      h1{
+        font-family: 'Playfair Display', serif;
+        font-style:italic;
+        font-size: 37px;
+        font-weight: bold;
+      }
+      span{
+        color:#c16cff;
+      }
+      nav{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-left:150px;
+      }
+      a{
+        color:white;
+        text-decoration:none;
+        margin:0 10px;
+      }
+      .connect{
+        border:1px solid #c16cff;
+        padding:4px 18px 4px 18px;
+        border-radius:35px;
+        font-weight:bold;
+        margin-left:200px;
+        font-size:25px;
+      }
+      .home {
+    min-height: 600px;
+    padding: 65px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 35px;
+}
+
+.home-content {
+    max-width: 600px;
+}
+
+.home-content h3 {
+    color: #d89aff;
+    font-family: 'Playfair Display', serif;
+    font-size: 27px;
+}
+
+.home-content h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 70px;
+    margin: 10px 0;
+}
+
+.home-content h1 span {
+    color: #bd69ed;
+}
+
+.home-content h2 {
+    font-size: 20px;
+    letter-spacing: 3px;
+    font-weight: 400;
+    margin-bottom: 15px;
+}
+
+.home-content h4 {
+    color: #d89aff;
+    font-size: 23px;
+    margin-bottom: 12px;
+    font-family: 'Playfair Display', serif;
+}
+
+.home-content p {
+    color: #c9c1d5;
+    line-height: 1.8;
+}
+
+.buttons {
+    margin-top: 25px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 23px;
+    background: linear-gradient(120deg, #d18aff, #8f3bd4);
+    color: #160c20;
+    text-decoration: none;
+    border-radius: 30px;
+    margin-right: 12px;
+    font-weight: 600;
+}
+
+.btn2 {
+    background: transparent;
+    color: white;
+    border: 1px solid #d18aff;
+}
+section {
+    padding: 65px 8%;
+}
+
+.heading {
+    font-family: 'Playfair Display', serif;
+    font-size: 38px;
+    margin-bottom: 25px;
+}
+
+.heading span {
+    color: #c16cff;
+}
+
+/* ABOUT */
+
+.about {
+    background: #121020;
+    border: 1px solid #49305f;
+    border-radius: 25px;
+    margin: 20px 6%;
+    padding: 35px;
+}
+
+.about p {
+    color: #c9c1d5;
+    line-height: 1.9;
+    font-size: 16px;
+}
+/* SKILLS */
+
+.skills-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.skill {
+    background: #261b38;
+    border: 1px solid #604078;
+    padding: 13px 25px;
+    border-radius: 30px;
+}
+
+.skill:hover {
+    background: #a34ddd;
+}
+/* PROJECTS */
+
+.project-container {
+    display: grid;
+    grid-template-columns: 1 1fr;
+}
+
+.project-card {
+    background: #171326;
+    border: 1px solid #49305f;
+    padding: 25px;
+    border-radius: 20px;
+}
+.project-card h3 {
+    color: #d89aff;
+    margin-bottom: 12px;
+}
+
+.project-card p {
+    color: #c9c1d5;
+    line-height: 1.7;
+}
+
+/* EDUCATION */
+
+.education-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.edu-card {
+    background: #171326;
+    padding: 25px;
+    border-radius: 18px;
+    border: 1px solid #49305f;
+}
+
+.edu-card h3 {
+    color: #d89aff;
+    margin-bottom: 10px;
+}
+
+/* CONTACT */
+
+.contact {
+    text-align: center;
+    background: #171326;
+    border: 1px solid #604078;
+    border-radius: 25px;
+    padding: 45px 20px;
+}
+
+.contact p {
+    color: #c9c1d5;
+    margin-bottom: 25px;
+}
+
+.contact a {
+    text-decoration: none;
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #b9a9c5;
+    border-top: 1px solid #49305f;
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 850px) {
+    nav ul {
+        display: none;
+    }
+
+    .home {
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+
+    .home-content h1 {
+        font-size: 48px;
+    }
+
+    .profile img {
+        width: 280px;
+        height: 330px;
+    }
+
+    .project-container {
+        grid-template-columns: 1fr;
+    }
+
+    .education-container {
+        grid-template-columns: 1fr;
+    }
+}     
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Sana<span>Nasreen</span></h1>
+
+        <nav>
+
+            <a href="#home" >Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#education">Education</a>
+            <a href="#contact">Contact</a>
+       
+            <a href="#connect" class="connect">Let's Connect</a> 
+     
+        </nav>
+    </header>
+    <main>
+        <!--home section-->
+
+    <div class="home" id="home">
+          
+       <div class="home-content">
+    
+           <h3>Hello, I'm ✨</h3>
+
+            <h1>Sana <span>Nasreen</span></h1>
+
+              <h2>B.TECH COMPUTER SCIENCE STUDENT</h2>
+
+            <h4>Dream • Code • Innovate</h4>
+
+            <p>
+                  A passionate and quick learner, aspiring to become
+                  an AI Engineer and build a better tomorrow with
+                  technology. I love exploring new ideas and creating
+                  innovative digital experiences.
+             </p>
+
+             <div class="buttons">
+              <a href="#projects" class="btn">Explore My Work →</a>
+              <a href="#contact" class="btn btn2">Contact Me</a>
+             </div>
+
+          </div> 
+
+        </div>
+
+        <!-- About Section -->
+
+        <section class="about" id="about">
+
+    <h2 class="heading">About <span>Me</span></h2>
+
+    <p>
+    Hi! I'm Sana Nasreen, a B.Tech Computer Science student
+    at NRIIT DTBU, Vijayawada.
+
+    I have a strong interest in Artificial Intelligence,
+    Programming and Web Development.
+
+    I enjoy learning new technologies, solving problems
+    and creating innovative solutions.
+
+    My dream is to become a successful AI Engineer and
+    contribute to the world through technology.
+    </p>
+
+        </section>
+    </main>
+     <!-- SKILLS SECTION -->
+
+<section id="skills">
+
+    <h2 class="heading">My <span>Skills</span></h2>
+
+    <div class="skills-container">
+
+        <div class="skill">🐍 Python</div>
+        <div class="skill">🌐 HTML</div>
+        <div class="skill">🎨 CSS</div>
+        <div class="skill">🤖 Artificial Intelligence</div>
+    </div>
+
+</section>
+
+<!-- PROJECTS SECTION -->
+
+<section id="projects">
+
+    <h2 class="heading">My <span>Projects</span></h2>
+
+    <div class="project-container">
+
+        <div class="project-card">
+            <h3>🌐 Web Development</h3>
+            <p>
+            Creative and responsive websites developed
+            using HTML, CSS and JavaScript.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- EDUCATION SECTION -->
+
+<section id="education">
+
+    <h2 class="heading">My <span>Education</span></h2>
+
+    <div class="education-container">
+
+        <div class="edu-card">
+            <h3>B.Tech Computer Science</h3>
+            <p>NRIIT DTBU, Vijayawada</p>
+            <p>Currently Pursuing</p>
+        </div>
+
+        <div class="edu-card">
+            <h3>Intermediate</h3>
+            <p>NRI Junior College</p>
+            <p>Marks: 987 / 1000</p>
+        </div>
+
+        <div class="edu-card">
+            <h3>Schooling</h3>
+            <p>Ravindra Bharathi School</p>
+            <p>Marks: 581 / 600</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CONTACT SECTION -->
+
+<section id="contact">
+
+    <div class="contact">
+
+        <h2 class="heading">Let's <span>Connect</span></h2>
+
+        <p>
+        Have an idea or an opportunity?
+        Let's connect and create something amazing!
+        </p>
+
+        <a href="" class="btn">
+            Send Me an Email ✉
+        </a>
+
+        <a href="https://www.linkedin.com/in/sana-nasreen-87a525425/" class="btn">
+            My LinkedIn ✉
+        </a>
+
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+    <p>© 2026 Sana Nasreen | Designed with 💜</p>
+</footer>
+
+</body>
+</html>
